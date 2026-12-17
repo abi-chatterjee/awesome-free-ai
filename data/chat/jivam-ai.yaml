@@ -1,0 +1,30 @@
+id: jivam-ai
+name: Jivam AI
+category: chat
+url: https://jivamai.com
+signup_url: https://jivamai.com/download/
+summary: Free desktop chat app for Windows, macOS and Ubuntu that runs on your own Sarvam AI or Krutrim Cloud API key, with no subscription or message limits.
+free_type: permanent
+access:
+- app
+requires:
+  account: false
+  credit_card: false
+  phone: null
+limits: null
+tos: ok
+data_use: null
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-17'
+evidence:
+- url: https://jivamai.com/pricing/
+  quote: "The Jivam desktop app is always free to download and use when you connect your own Sarvam AI or Krutrim Cloud API key, no subscription required to get started."
+  checked: '2026-12-17'
+- url: https://jivamai.com/download/
+  quote: "Free to use with your own Sarvam AI or Krutrim Cloud API key."
+  checked: '2026-12-17'
+- url: https://jivamai.com/pricing/
+  quote: "Free ₹0 / month ... ✓ Bring your own API key ✓ Desktop app for macOS, Windows & Ubuntu"
+  checked: '2026-12-17'
